@@ -1,0 +1,25 @@
+{
+  "rpcUrl": "https://api.mainnet-beta.solana.com",
+  "privateKey": "YOUR_PRIVATE_KEY_BASE58_HERE",
+  "targetAddresses": [
+    "FdHEV7sRsHJch6LmnEBtzLtU28zK3Dogb9tbhXLNyyGT"
+  ],
+  "amountMultiplier": 1.0,
+  "minAmount": 0.01,
+  "maxAmount": 10.0,
+  "enabled": true,
+  "delayMs": 100,
+  "slippage": 1.0,
+  "transactionFee": 5000,
+  "takeProfit": 1.05,
+  "stopLoss": 0.95,
+  "enableStopLoss": true,
+  "enableTakeProfit": true,
+  "onlyBuy": false,
+  "onlySell": false,
+  "network": {
+    "proxy": "http://proxy-server:port",
+    "timeout": 30000
+  }
+}
+

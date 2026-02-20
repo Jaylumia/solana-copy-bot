@@ -1,0 +1,39 @@
+# 依赖
+node_modules/
+package-lock.json
+
+# 构建输出
+dist/
+*.js
+*.js.map
+
+# 配置和密钥
+config.json
+.env
+.env.local
+
+# 日志
+*.log
+logs/
+
+# 交易记录
+pump_fun_swaps.json
+positions.json
+transactions/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.temp
+
+# SSH 密钥
+*.pem

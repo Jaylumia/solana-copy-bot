@@ -1,0 +1,25 @@
+{
+  "rpcUrl": "https://mainnet.helius-rpc.com/?api-key=13d27834-2459-4562-9b97-63d56e192c82",
+  "privateKey": "YOUR_PRIVATE_KEY",
+  "targetAddresses": [
+    "FdHEV7sRsHJch6LmnEBtzLtU28zK3Dogb9tbhXLNyyGT"
+  ],
+  "amountMultiplier": 0.5,
+  "minAmount": 0.01,
+  "maxAmount": 0.03,
+  "enabled": true,
+  "delayMs": 100,
+  "slippage": 1.0,
+  "transactionFee": 5000,
+  "takeProfit": 1.05,
+  "stopLoss": 0.95,
+  "enableStopLoss": true,
+  "enableTakeProfit": true,
+  "onlyBuy": false,
+  "onlySell": false,
+  "network": {
+    "proxy": "http://127.0.0.1:7890",
+    "timeout": 30000
+  }
+}
+
